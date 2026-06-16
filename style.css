@@ -1,0 +1,20 @@
+/*
+Theme Name: Avonix Studio
+Theme URI: https://github.com/Avonix-Studio/avonix-studio
+Author: Avonix Studio
+Author URI: https://avonix.studio
+Description: A premium, gallery-grade one-page theme for Avonix Studio, a Shopify design and development studio. Quiet studio chrome, client work carries the color. Built as a custom classic theme with no build step. The work is the hero.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: avonix-studio
+Tags: one-page, custom-background, custom-menu, featured-images, full-width-template, portfolio
+*/
+
+/*
+ * All theme styles live in assets/css/theme.css (enqueued in functions.php).
+ * This file only carries the WordPress theme header above.
+ */
